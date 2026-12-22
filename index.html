@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Квартира в 3D</title>
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#e9e4da;font:16px/1.3 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#3a1218;-webkit-tap-highlight-color:transparent}
+#view canvas{position:fixed;inset:0;touch-action:none;display:block;cursor:grab}#view canvas:active{cursor:grabbing}
+#load{position:fixed;inset:0;display:grid;place-items:center;padding:24px;text-align:center;font-size:18px}
+#hint{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);left:16px;right:16px;margin:auto;width:fit-content;max-width:calc(100% - 32px);padding:9px 14px;border-radius:12px;background:#fffdf8ee;text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}#hint.on{opacity:1}
+#rooms{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;overflow-x:auto;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 14px);scrollbar-width:none}#rooms::-webkit-scrollbar{display:none}
+#rooms button{flex:none;min-height:46px;padding:0 17px;border:1px solid #c9ab74;border-radius:23px;background:#fffdf8;color:#3a1218;font:inherit;cursor:pointer}#rooms button[aria-pressed=true]{background:#5a1620;border-color:#5a1620;color:#fff}#rooms button:focus-visible{outline:3px solid #2f5a4c;outline-offset:2px}
+@media(min-width:1000px){#rooms{justify-content:center}}</style></head>
+<body><div id="view"></div><div id="load" role="status">Загружаю квартиру…</div><div id="hint" role="status"></div><nav id="rooms" aria-label="Комнаты"></nav><script type="module" src="app.js"></script></body></html>
